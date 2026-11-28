@@ -5,7 +5,7 @@ import fs from 'node:fs/promises';
 
 const SITE = 'https://strongwoman.kr';
 const BLOG = 'https://blog.naver.com/strongwoman_1316';
-const OG = SITE + '/assets/homepage-og-20261120-v3.jpg';
+const OG = SITE + '/assets/homepage-og-20261129.jpg';
 const ROOT = new URL('../', import.meta.url);
 
 const blog = JSON.parse(await fs.readFile(new URL('data/blog.json', ROOT), 'utf8'));
