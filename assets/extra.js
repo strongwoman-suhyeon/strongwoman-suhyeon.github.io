@@ -282,3 +282,11 @@
   const cta = row.querySelector('.nav-cta');
   if (cta) cta.after(a); else row.appendChild(a);
 })();
+
+/* 생각창고 아이콘(파비콘) 연결 (2026-11-29) */
+(() => {
+  const add = (rel, href, type, sizes) => { if (document.querySelector('link[rel="' + rel + '"][href="' + href + '"]')) return; const l = document.createElement('link'); l.rel = rel; l.href = href; if (type) l.type = type; if (sizes) l.sizes = sizes; document.head.appendChild(l); };
+  add('icon', '/favicon.svg', 'image/svg+xml');
+  add('icon', '/favicon.ico', null, '16x16 32x32 48x48');
+  add('apple-touch-icon', '/apple-touch-icon.png', null, '180x180');
+})();
