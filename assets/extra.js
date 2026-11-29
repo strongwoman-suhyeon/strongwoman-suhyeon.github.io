@@ -106,7 +106,7 @@
     const books = posts.filter(isBook);
     const hEl = $('#today-health');
     if (hEl && health.length) {
-      const p = health[dayIndex % health.length];
+      const p = health.slice().sort((a, b) => new Date(b.date) - new Date(a.date))[0]; /* 항상 가장 최근 건강테크 회차 */
       const n = healthNo(p.title);
       hEl.href = p.link;
       hEl.innerHTML = '<span class="label"><i>오늘의 건강테크</i>' + (n ? n + '회' : '') + '</span>' +
