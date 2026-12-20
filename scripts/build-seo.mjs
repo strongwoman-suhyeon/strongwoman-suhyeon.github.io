@@ -22,7 +22,7 @@ const books = byCat('2026_50일 재독여행', '생각창고·독서', '북인�
 const essays = byCat('스트롱우먼_생각에세이', '박수현 소개', '프롤로그');
 
 const NAV = [
-  ['/', '홈'], ['/about/', '박수현 소개'], ['/care/', '보장분석'], ['/health/', '건강테크'], ['/library/', '북인사이트'], ['/claim/', '보험금 청구'],
+  ['/', '홈'], ['/about/', '박수현 소개'], ['/care/', '보장분석'], ['/health/', '건강테크'], ['/library/', '북인사이트'], ['/claim/', '보험금 청구'], ['/hira/', '고지사항 정리'],
 ];
 
 function layout({ path, title, desc, h1, eyebrow, lead, body, jsonld = [], crumbs }) {
