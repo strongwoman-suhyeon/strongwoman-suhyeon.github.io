@@ -67,7 +67,7 @@ ${body}
 </main>
 <footer class="foot"><div class="wrap">
 <p><b>스트롱우먼 박수현</b> · 광주 라이프플래너 · 오늘을 지키고 내일을 설계합니다</p>
-<nav aria-label="바로가기"><a href="/">홈페이지</a><a href="/card/">전자명함·전화 상담</a><a href="/claim/">보험금 청구 서류</a><a href="${BLOG}" rel="noopener">네이버 블로그</a><a href="https://www.youtube.com/@strongwoman_suhyeon" rel="noopener">유튜브</a></nav>
+<nav aria-label="바로가기"><a href="/">홈페이지</a><a href="/card/">전자명함·전화 상담</a><a href="/claim/">보험금 청구 서류</a><a href="/hira/">고지사항 정리 도구</a><a href="${BLOG}" rel="noopener">네이버 블로그</a><a href="https://www.youtube.com/@strongwoman_suhyeon" rel="noopener">유튜브</a></nav>
 <p class="note">보험 보장은 상품과 약관에 따라 다르며, 이 페이지는 특정 상품의 가입 권유나 보장 확약이 아닙니다. 건강 정보는 일반적인 생활 정보이며 개인별 의료 자문이 아닙니다.</p>
 <p class="note">© ${new Date().getFullYear()} 스트롱우먼 박수현</p>
 </div></footer>
@@ -144,7 +144,7 @@ pages['care'] = layout({
 <div class="callout"><b>기존 계약을 해지하고 새 계약을 체결하기 전에</b><span>보험료 인상, 가입 거절, 보장 제한 등이 생길 수 있습니다. 변경 전에는 기존 계약의 조건과 새 계약의 차이를 충분히 확인하세요.</span></div>
 <h2>보험금 청구, 서류부터 접수까지</h2>
 <p>상황별 필요 서류를 확인하고, 보험사별 청구서 양식을 받아 모바일로 바로 접수하세요.</p>
-<p class="cta"><a class="btn" href="/claim/">보험금 청구 안내 보기</a><a class="btn ghost" href="/card/">전자명함에서 상담 문의</a></p>
+<p class="cta"><a class="btn" href="/claim/">보험금 청구 안내 보기</a><a class="btn ghost" href="/hira/">심평원 고지사항 정리 도구</a><a class="btn ghost" href="/card/">전자명함에서 상담 문의</a></p>
 </div></section>`,
 });
 
@@ -248,6 +248,7 @@ const urls = [
   ['/library/', latest(books), 'weekly', '0.8'],
   ['/card/', '2026-11-26', 'monthly', '0.7'],
   ['/claim/', '2026-11-23', 'monthly', '0.7'],
+  ['/hira/', '2026-12-21', 'monthly', '0.7'],
 ];
 const sm = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
